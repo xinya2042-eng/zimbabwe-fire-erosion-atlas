@@ -1,0 +1,20 @@
+{
+  "label": "GloREDa 月侵蚀力气候均值",
+  "unit": "MJ·mm/(ha·h)",
+  "months": {
+    "January": {
+      "mean": 709.934293303509,
+      "pixels": 386262,
+      "source_unit": null
+    },
+    "July": {
+      "mean": 36.20468490299331,
+      "pixels": 386262,
+      "source_unit": null
+    }
+  },
+  "year_scope": "monthly climatology",
+  "analysis_grid": "1 km equal-area nearest-neighbour sampling",
+  "doi": "10.5281/zenodo.8036998",
+  "license": "CC BY 4.0"
+}

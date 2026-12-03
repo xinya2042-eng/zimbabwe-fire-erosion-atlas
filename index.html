@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,"><title>津巴布韦火灾影响下土壤侵蚀地图集</title>
+<link rel="stylesheet" href="vendor/maplibre-gl.css"><link rel="stylesheet" href="style.css">
+<script defer src="vendor/maplibre-gl.js"></script><script defer src="vendor/pmtiles.js"></script>
+<script defer src="vendor/geotiff.js"></script><script defer src="vendor/proj4.js"></script><script defer src="app.js"></script>
+</head><body>
+<header class="masthead"><div><p class="context">ZIMBABWE · FIRE & SOIL EROSION · 2001—2019</p>
+<h1>津巴布韦2001—2019年火灾影响下土壤侵蚀时空演变交互式地图集</h1><p class="subtitle">Vieira 等公开模型产品 · 火前、火后及增量 · 原始 200 m 等面积网格</p></div>
+<form id="search-form"><label for="search">定位到地点</label><div class="search-row"><input id="search" list="locations" placeholder="城市、省名或经纬度" autocomplete="off"><datalist id="locations"></datalist><button>定位</button></div><output id="search-result" aria-live="polite"></output></form></header>
+<nav class="tabs" id="tabs" aria-label="研究模块"><button data-tab="map">专题地图</button><button data-tab="compare">卷帘与分屏</button><button data-tab="region">区域统计</button><button data-tab="trend">时空演变</button><button data-tab="hot">热点追踪</button><button data-tab="methods">研究方法</button></nav>
+<nav class="timeline public-time" id="timeline" aria-label="研究年份"><div class="timeline-label"><button id="play">▶ 播放</button></div><div id="years"></div></nav>
+<main class="layout">
+<section class="map-card"><div class="map-head"><div><p class="context" id="map-kicker">专题地图</p><h2 id="map-title"></h2></div>
+<div class="actions"><button id="home">全国视图</button><button id="png">保存地图 PNG</button></div></div>
+<div class="map-frame" id="map-frame"><div id="map-left" class="map-view"></div><div id="map-right" class="map-view" hidden></div>
+<div id="compare-labels" hidden><span id="left-label"></span><span id="right-label"></span></div><div id="divider" hidden></div>
+<div id="legend" hidden></div><div id="map-status" role="status" hidden></div></div>
+<div class="map-foot"><span>点击地图查询像元</span><span>边界 · geoBoundaries | 城市、水系 · Natural Earth</span></div></section>
+<aside class="side"><div id="tools" class="card"></div><div id="results" class="card"></div></aside>
+</main><footer>制图 王新亚 · 现代地图学 · 公开数据课程版 · 模型估算的坡面土壤流失</footer>
+</body></html>
+
+
