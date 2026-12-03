@@ -2,6 +2,8 @@
 
 制图 王新亚。中国科学院大学现代地图学课程公开数据版。
 
+[在线访问课程地图集](https://xinya2042-eng.github.io/zimbabwe-fire-erosion-atlas/)
+
 ## 运行
 
 本项目以 GitHub Pages 从 `main` 分支根目录部署。静态入口为 `index.html`，地图与框选统计均在浏览器执行。支持 HTTP Range 的静态服务可用于本地预览。截图和 CSV 可从地图界面下载。
@@ -39,3 +41,4 @@ NASA LP DAAC MODIS MCD64A1 Collection 6.1 月产品（2001—2019 年），无�
 - [作品截图](screenshots/)
 
 项目源代码采用 MIT 许可。第三方软件和数据分别沿用各自许可。
+
