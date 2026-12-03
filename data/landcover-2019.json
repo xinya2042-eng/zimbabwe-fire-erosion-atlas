@@ -1,0 +1,34 @@
+{
+  "year": 2019,
+  "name": "GLC_FCS30D v2",
+  "license": "CC BY 4.0",
+  "doi": "10.5281/zenodo.15063683",
+  "analysis": "Nearest-neighbour indicative 1 km equal-area samples; separate from the erosion product",
+  "pixels": 390770,
+  "cropland_percent": 16.841620390511043,
+  "files": [
+    "https://data.source.coop/portolan-mirrors/glc-fcs30d/glc_fcs30d/2019/E20-E25/2019-E25S15/2019-E25S15.tif",
+    "https://data.source.coop/portolan-mirrors/glc-fcs30d/glc_fcs30d/2019/E20-E25/2019-E25S20/2019-E25S20.tif",
+    "https://data.source.coop/portolan-mirrors/glc-fcs30d/glc_fcs30d/2019/E30-E35/2019-E30S15/2019-E30S15.tif",
+    "https://data.source.coop/portolan-mirrors/glc-fcs30d/glc_fcs30d/2019/E30-E35/2019-E30S20/2019-E30S20.tif"
+  ],
+  "class_counts": {
+    "10": 65750,
+    "11": 62,
+    "51": 2,
+    "52": 2065,
+    "61": 217,
+    "62": 182855,
+    "71": 4,
+    "91": 70,
+    "120": 134015,
+    "122": 119,
+    "130": 1143,
+    "181": 1,
+    "182": 259,
+    "183": 49,
+    "190": 676,
+    "200": 4,
+    "210": 3479
+  }
+}
