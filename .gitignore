@@ -1,0 +1,6 @@
+source_cache/
+evidence/
+__pycache__/
+.env*
+*.part
+*.log
